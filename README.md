@@ -1,2 +1,9 @@
 # diffusion-examples
-Image genaration examles using AI diffusion models
+
+Image genaration examples using AI diffusion models.
+
+## Subdirectories
+
+- [Stable Diffusion V1.5](sd)
+- [ZImage Turbo](zimage)
+
