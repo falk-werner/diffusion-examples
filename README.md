@@ -1,6 +1,6 @@
 # diffusion-examples
 
-Image genaration examples using AI diffusion models.
+Image genaration examples using local AI diffusion models.
 
 ## Subdirectories
 
